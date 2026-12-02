@@ -1,0 +1,6 @@
+<resources>
+    <!-- Tema da janela (aparece só enquanto o Compose carrega); as cores das telas ficam em ui/tema -->
+    <style name="Theme.BoraUni" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fundo_claro</item>
+    </style>
+</resources>
