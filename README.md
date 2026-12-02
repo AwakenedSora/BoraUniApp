@@ -57,21 +57,6 @@ o celular (ou emulador) → ▶ Run.
   `get("/api/roles") { call.respond(regras.listarRoles(filtros)) }`.
 - **Retrofit**: o cliente HTTP mais usado no Android. Você descreve a API numa interface com anotações
   (`@GET("api/roles")`) e ele gera o código de requisição e conversão de JSON.
-
-### Por que o webservice roda dentro do app?
-
-O pedido era: **banco local para facilitar a demonstração** e **ter webservice**. Um servidor separado
-(num PC ou na nuvem) exigiria internet ou o PC ligado na mesma rede durante a apresentação.
-Com o servidor embutido:
-
-- o app funciona sozinho, em qualquer celular, até no modo avião;
-- a arquitetura continua sendo **cliente → HTTP → webservice → banco**, igual a um app com back-end
-  de verdade (e igual ao que o Supabase fazia);
-- na apresentação, dá para abrir `http://<ip-do-celular>:8080/api/roles` no navegador do PC (mesma
-  rede Wi-Fi) e mostrar o JSON ao vivo. O endereço aparece na aba **Perfil**;
-- para mover o webservice para a nuvem no futuro, basta trocar `URL_BASE` em `ClienteApi.kt`: as
-  telas e os serviços não mudam.
-
 ---
 
 ## Arquitetura
